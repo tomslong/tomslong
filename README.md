@@ -89,7 +89,7 @@ A handcrafted **Electron + Canvas** companion that lives on your desktop and rea
 
 ## 🤝 Let's connect
 
-I'm open to opportunities where I can build **AI-native tools and products** end to end — and always happy to talk about agents, developer tooling and craft. Say hi on GitHub.
+I'm open to opportunities where I can build **AI-native tools and products** end to end — and always happy to talk about agents, developer tooling and craft. The easiest way to reach me is right here on GitHub: [open an issue](https://github.com/tomslong/tomslong/issues/new) or say hi on [my profile](https://github.com/tomslong).
 
 <p align="center">
   <a href="https://github.com/tomslong"><img src="https://img.shields.io/badge/GitHub-tomslong-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — tomslong" /></a>
